@@ -29,3 +29,23 @@ accuracy_test/test_distance/
 
 # Runtime output
 *.log
+
+# Local diagnostic and experimental scripts
+/check_db.py
+/check_doctors.py
+/check_doctors_detailed.py
+/check_medicines.py
+/compare_models.py
+/evaluate_accuracy.py
+/generate_real_qr.py
+/test_face.py
+/test_latency.py
+/test_pharmacist_search.py
+/test_reset_password.py
+/test_robustness.py
+/test_verify.py
+
+# Internal development documentation
+/GITHUB_PREPARATION_NOTES.md
+/HARDWARE_SETUP.md
+/static/patient_data/README.md
