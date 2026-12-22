@@ -1,12 +1,15 @@
 -- MediDrop database schema
 -- Consolidated from the supplied MySQL 8.0.35 table exports.
 -- Schema only: this file does not contain patient, user, or application records.
+-- Review the security and design notes before using this schema beyond a local demo.
 
 CREATE DATABASE IF NOT EXISTS `pharmacy_dispenser`
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_0900_ai_ci;
 
 USE `pharmacy_dispenser`;
+
+-- Tables are ordered to satisfy foreign-key dependencies.
 
 -- Table: users
 CREATE TABLE `users` (
@@ -150,3 +153,4 @@ CREATE TABLE `dispense_history` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 -- End of schema.
+-- No DROP TABLE statements are included; existing tables will not be deleted.
