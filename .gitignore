@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.h
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Patient and biometric data
+static/patient_data/patients.json
+static/patient_data/patient_images/
+accuracy_test/database/
+accuracy_test/test_authorized/
+accuracy_test/test_impostors/
+accuracy_test/test_distance/
+
+# Runtime output
+*.log

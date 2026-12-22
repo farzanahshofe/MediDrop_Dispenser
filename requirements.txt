@@ -1,0 +1,13 @@
+Flask
+Flask-Cors
+mysql-connector-python
+python-dotenv
+PyJWT
+requests
+numpy
+opencv-python
+face-recognition
+Werkzeug
+pytest
+beautifulsoup4
+matplotlib
